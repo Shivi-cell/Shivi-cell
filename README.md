@@ -25,29 +25,85 @@ I enjoy solving complex engineering problems, building RESTful APIs, optimizing 
 - 📚 Continuously improving my knowledge of **DSA, LLD and HLD**
 - 📍 Based in Noida, India
 
+
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Languages & Core Engineering
+![Java](https://img.shields.io/badge/Java_8%2F17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p>   \<img src="[https://skillicons.dev/icons?i=java,js](https://skillicons.dev/icons?i=java,js)" /> \</p>
+- Multithreading & Concurrency
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Java 8 Features (Streams, Lambda Expressions, Functional Interfaces)
 
-### Backend Development
+### ⚙️ Backend Frameworks & Messaging
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-<p>   \<img src="[https://skillicons.dev/icons?i=spring,hibernate](https://skillicons.dev/icons?i=spring,hibernate)" />   \<img src="[https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)" /> \</p>
+- Spring Data JPA
+- Spring Data MongoDB
+- RESTful API Development
+- Microservices Architecture
+- Apache Kafka
 
-### Databases
+### 🎨 Frontend Technologies
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,redis](https://skillicons.dev/icons?i=mongodb,mysql,redis)" /> \</p>
+- AJAX
 
-### Tools & Technologies
+### 🗄️ Databases & Caching
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,docker](https://skillicons.dev/icons?i=git,github,postman,idea,docker)" /> \</p>
+- MongoDB Aggregation Framework
+- 2dsphere Geospatial Indexing
+- Database Index Design & Query Optimization
+- MongoDB Slow-Query Analysis
+- Redis Caching
+- ACID Transactions
 
-### Frontend Fundamentals
+### 🏗️ Design, Testing & Performance Engineering
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
-<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,jquery](https://skillicons.dev/icons?i=html,css,jquery)" />
-\</p>
+- Low-Level Design (LLD)
+- Object-Oriented Design & Design Patterns
+- Clean Architecture
+- Unit Testing with JUnit
+- JVM Internals & Garbage Collection
+- Heap Dump & Thread Dump Analysis
+- Memory Leak Investigation using Eclipse MAT
+- Application Performance Troubleshooting
+
+### ☁️ Cloud & Services
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+- AWS S3
+- AWS SES
+- Firebase Push Notifications
+
+### 🔧 DevOps & Developer Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+- Jira
+- Shell Scripting
+- AI-Assisted Development: Claude, GitHub Copilot
+
 
 ## 💡 What I Work On
 
@@ -78,37 +134,47 @@ I enjoy solving complex engineering problems, building RESTful APIs, optimizing 
 - Exploring database indexing, query optimization and scalable data retrieval.
 - Practicing backend system design and microservices architecture.
 
-## 📚 Currently Learning
 
-- Advanced Java and JVM Internals
-- Multithreading and Concurrency
-- Spring Boot and Hibernate
-- Apache Kafka and Event-Driven Architecture
-- Low-Level Design (LLD)
-- High-Level Design (HLD)
-- Distributed Systems and Scalability
-- Data Structures and Algorithms
 
 ## 📊 GitHub Statistics
 
-<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Shivi-cell&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Shivi-cell\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shivi-cell&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shivi-cell\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shivi-cell&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivi-cell&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Shivi-cell&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Shivi-cell\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=Shivi-cell&theme=tokyonight&hide_border=true" />
+</p>
+
+
 
 ## 🐍 Contribution Graph
 
 <p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Shivi-cell/Shivi-cell/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Shivi-cell/Shivi-cell/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
-\</p>
+  <img
+    src="https://raw.githubusercontent.com/Shivi-cell/Shivi-cell/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
+
 
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, discussing backend engineering, exploring new technologies, and collaborating on interesting software projects.
 
-<p align="left">   \<a href="[https://www.linkedin.com/in/shivam-chaubey-9ba228245](https://www.linkedin.com/in/shivam-chaubey-9ba228245)">     \<img src="[https://img.shields.io/badge/LinkedIn-Shivam%20Chaubey-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Shivam%20Chaubey-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Shivi-cell](https://github.com/Shivi-cell)">     \<img src="[https://img.shields.io/badge/GitHub-Shivi--cell-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Shivi--cell-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam_Chaubey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-chaubey-9ba228245)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Shivi--cell-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shivi-cell)
 
 ---
 
-<p align="center">   \<i>"Great software is built through continuous learning, thoughtful engineering, and solving real-world problems."\</i> \</p>
+<p align="center">
+  <i>"Great software is built through continuous learning, thoughtful engineering, and solving real-world problems."</i>
+</p>
 
-<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories. \</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+</p>
